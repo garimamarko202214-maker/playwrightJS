@@ -68,7 +68,7 @@ let ltest= "    mohit     "
 console.log(ltest.trim());
 let replaceltest=ltest.replace("mohit","hero").trim();  
 console.log(replaceltest);
-
+console.log("Feature branch code");
 let finalmsg="total price is 200 usd"
 let value=finalmsg.split(" ")[3]
 console.log(typeof value);
